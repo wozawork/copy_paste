@@ -113,8 +113,8 @@ class MainActivity : ComponentActivity() {
         var customerID = "dummy"
         val csid = UUID.randomUUID().toString()
         val extendedOptions = ExtendedOptions()
-        serverUrl = "https://wup-lizzietest.eu.v2.customers.biocatch.com"
-        customerID = "lizzietest"
+        serverUrl = "https://wup-sunnytest.au.v2.customers.biocatch.com"
+        customerID = "sunnytest"
         Log.d(SDK_TAG, "csid: $csid")
 
 
